@@ -1,0 +1,198 @@
+/* src/components/Content.css */
+
+.page-header {
+    margin-bottom: 30px;
+    color: #007bff;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* --- Doctor Card Grid (for Doctors.js) --- */
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.doctor-card {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-card h3 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.doctor-card p {
+    color: #666;
+    margin-bottom: 15px;
+    font-size: 0.95em;
+}
+
+.doctor-card .specialty {
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.doctor-card button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.doctor-card button:hover {
+    background-color: #1e7e34;
+}
+
+/* --- Appointment List (for MyAppointments.js) --- */
+.appointments-list {
+    list-style: none;
+    padding: 0;
+}
+
+.appointment-item {
+    background-color: #fff;
+    padding: 15px 25px;
+    border-left: 5px solid #007bff; /* Highlight strip */
+    border-radius: 6px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.appointment-details {
+    text-align: left;
+}
+
+.appointment-details p {
+    margin: 5px 0;
+    color: #333;
+}
+
+.appointment-details .doctor-name {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #007bff;
+}
+
+.appointment-item .cancel-btn {
+    background-color: #dc3545; /* Red */
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.appointment-item .cancel-btn:hover {
+    background-color: #c82333;
+}
+
+/* src/components/Content.css - Add these styles */
+
+/* --- Modal/Overlay for Booking Form in Doctors.js --- */
+.booking-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent dark background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000; /* Ensure it's on top */
+}
+
+.booking-form-card {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 450px;
+    position: relative;
+}
+
+.booking-form-card .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 1.2em;
+    cursor: pointer;
+    color: #999;
+}
+
+.booking-form-card .form-header {
+    color: #007bff;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* Re-use existing form-group and input styles from Form.css/general content */
+.booking-form-card .form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.booking-form-card select,
+.booking-form-card input[type="text"] {
+    /* Uses existing input styles for full width */
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* --- Reschedule form in MyAppointments.js --- */
+.reschedule-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.reschedule-input {
+    padding: 8px;
+    border: 1px solid #007bff;
+    border-radius: 4px;
+    flex-grow: 1;
+    max-width: 250px;
+}
+
+.reschedule-submit-btn {
+    background-color: #007bff !important;
+    color: white !important;
+    padding: 8px 10px !important;
+    border: none !important;
+    border-radius: 4px !important;
+    cursor: pointer;
+}
+
+.reschedule-cancel-btn {
+    background-color: #6c757d !important;
+    color: white !important;
+    padding: 8px 10px !important;
+    border: none !important;
+    border-radius: 4px !important;
+    cursor: pointer;
+}

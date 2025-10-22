@@ -1,0 +1,28 @@
+/* src/components/Layout/Layout.css */
+
+/* Basic reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7f9;
+}
+
+.layout-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensure the wrapper takes at least the full viewport height */
+}
+
+.main-content-area {
+    flex: 1; /* Allows the main content to take up all available space */
+    padding: 20px;
+    max-width: 1200px; /* Optional: Center content on large screens */
+    margin: 0 auto;
+    width: 100%;
+}
